@@ -1,0 +1,233 @@
+[
+    {
+        "team1_name": "CS Cricket Team",
+        "team1_data": {
+            "team_name": "CS Cricket Team",
+            "win_rate": 0.08,
+            "recent_performance": 0.3,
+            "avg_player_strength": 0.08,
+            "consistency_score": 0.98
+        },
+        "team2_name": "SE Cricket Team",
+        "team2_data": {
+            "team_name": "SE Cricket Team",
+            "win_rate": 0.07,
+            "recent_performance": 0.61,
+            "avg_player_strength": 0.51,
+            "consistency_score": 0.11
+        },
+        "winner_id": 1,
+        "event_date": "2026-03-10",
+        "sport": "Cricket"
+    },
+    {
+        "team1_name": "SE Cricket Team",
+        "team1_data": {
+            "team_name": "SE Cricket Team",
+            "win_rate": 0.58,
+            "recent_performance": 0.53,
+            "avg_player_strength": 0.12,
+            "consistency_score": 0.07
+        },
+        "team2_name": "CS Cricket Team",
+        "team2_data": {
+            "team_name": "CS Cricket Team",
+            "win_rate": 0.83,
+            "recent_performance": 0.68,
+            "avg_player_strength": 0.81,
+            "consistency_score": 0.44
+        },
+        "winner_id": 1,
+        "event_date": "2026-03-18",
+        "sport": "Cricket"
+    },
+    {
+        "team1_name": "CS Cricket Team",
+        "team1_data": {
+            "team_name": "CS Cricket Team",
+            "win_rate": 0.57,
+            "recent_performance": 0.02,
+            "avg_player_strength": 0.42,
+            "consistency_score": 0.42
+        },
+        "team2_name": "SE Cricket Team",
+        "team2_data": {
+            "team_name": "SE Cricket Team",
+            "win_rate": 0.62,
+            "recent_performance": 0.85,
+            "avg_player_strength": 0.38,
+            "consistency_score": 0.91
+        },
+        "winner_id": 2,
+        "event_date": "2026-03-26",
+        "sport": "Cricket"
+    },
+    {
+        "team1_name": "CS Football Team",
+        "team1_data": {
+            "team_name": "CS Football Team",
+            "win_rate": 0.64,
+            "recent_performance": 0.36,
+            "avg_player_strength": 0.09,
+            "consistency_score": 0.18
+        },
+        "team2_name": "SE Football Team",
+        "team2_data": {
+            "team_name": "SE Football Team",
+            "win_rate": 0.3,
+            "recent_performance": 0.14,
+            "avg_player_strength": 0.08,
+            "consistency_score": 0.19
+        },
+        "winner_id": 1,
+        "event_date": "2026-03-11",
+        "sport": "Football"
+    },
+    {
+        "team1_name": "SE Football Team",
+        "team1_data": {
+            "team_name": "SE Football Team",
+            "win_rate": 0.62,
+            "recent_performance": 0.84,
+            "avg_player_strength": 0.69,
+            "consistency_score": 0.78
+        },
+        "team2_name": "CS Football Team",
+        "team2_data": {
+            "team_name": "CS Football Team",
+            "win_rate": 0.34,
+            "recent_performance": 0.54,
+            "avg_player_strength": 0.71,
+            "consistency_score": 0.52
+        },
+        "winner_id": 1,
+        "event_date": "2026-03-21",
+        "sport": "Football"
+    },
+    {
+        "team1_name": "CS Football Team",
+        "team1_data": {
+            "team_name": "CS Football Team",
+            "win_rate": 0.04,
+            "recent_performance": 0.26,
+            "avg_player_strength": 0.87,
+            "consistency_score": 0.7
+        },
+        "team2_name": "SE Football Team",
+        "team2_data": {
+            "team_name": "SE Football Team",
+            "win_rate": 0.53,
+            "recent_performance": 0.75,
+            "avg_player_strength": 0.69,
+            "consistency_score": 0.5
+        },
+        "winner_id": 2,
+        "event_date": "2026-03-29",
+        "sport": "Football"
+    },
+    {
+        "team1_name": "CS Basketball Team",
+        "team1_data": {
+            "team_name": "CS Basketball Team",
+            "win_rate": 1,
+            "recent_performance": 0.84,
+            "avg_player_strength": 0.21,
+            "consistency_score": 0.29
+        },
+        "team2_name": "SE Basketball Team",
+        "team2_data": {
+            "team_name": "SE Basketball Team",
+            "win_rate": 0.96,
+            "recent_performance": 0.32,
+            "avg_player_strength": 0.56,
+            "consistency_score": 0.94
+        },
+        "winner_id": 1,
+        "event_date": "2026-03-12",
+        "sport": "Basketball"
+    },
+    {
+        "team1_name": "SE Basketball Team",
+        "team1_data": {
+            "team_name": "SE Basketball Team",
+            "win_rate": 0.32,
+            "recent_performance": 0.4,
+            "avg_player_strength": 0.05,
+            "consistency_score": 0.5
+        },
+        "team2_name": "CS Basketball Team",
+        "team2_data": {
+            "team_name": "CS Basketball Team",
+            "win_rate": 0.35,
+            "recent_performance": 0.45,
+            "avg_player_strength": 0.98,
+            "consistency_score": 0.64
+        },
+        "winner_id": 2,
+        "event_date": "2026-03-20",
+        "sport": "Basketball"
+    },
+    {
+        "team1_name": "CS Basketball Team",
+        "team1_data": {
+            "team_name": "CS Basketball Team",
+            "win_rate": 0.87,
+            "recent_performance": 0.57,
+            "avg_player_strength": 0.86,
+            "consistency_score": 0.57
+        },
+        "team2_name": "SE Basketball Team",
+        "team2_data": {
+            "team_name": "SE Basketball Team",
+            "win_rate": 0.78,
+            "recent_performance": 0.68,
+            "avg_player_strength": 0.82,
+            "consistency_score": 0.87
+        },
+        "winner_id": 1,
+        "event_date": "2026-03-30",
+        "sport": "Basketball"
+    },
+    {
+        "team1_name": "CS Football Team",
+        "team1_data": {
+            "team_name": "CS Football Team",
+            "win_rate": 0.5,
+            "recent_performance": 0.5,
+            "avg_player_strength": 0.5,
+            "consistency_score": 0.5
+        },
+        "team2_name": "SE Football Team",
+        "team2_data": {
+            "team_name": "SE Football Team",
+            "win_rate": 0.5,
+            "recent_performance": 0.5,
+            "avg_player_strength": 0.5,
+            "consistency_score": 0.5
+        },
+        "winner_id": 1,
+        "event_date": "2026-04-28",
+        "sport": "Football"
+    },
+    {
+        "team1_name": "CS Football Team",
+        "team1_data": {
+            "team_name": "CS Football Team",
+            "win_rate": 1,
+            "recent_performance": 0.56,
+            "avg_player_strength": 0.62,
+            "consistency_score": 0.64
+        },
+        "team2_name": "SE Football Team",
+        "team2_data": {
+            "team_name": "SE Football Team",
+            "win_rate": 0,
+            "recent_performance": 0.63,
+            "avg_player_strength": 0.56,
+            "consistency_score": 0.63
+        },
+        "winner_id": 1,
+        "event_date": "2026-04-29",
+        "sport": "Football"
+    }
+]

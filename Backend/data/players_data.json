@@ -1,0 +1,834 @@
+[
+    {
+        "id": 2,
+        "name": "Muhammad Sohaib",
+        "recent_form_score": 0.85,
+        "career_rating": 0.9,
+        "fitness_score": 0.8,
+        "consistency_score": 0.88
+    },
+    {
+        "id": 3,
+        "name": "Shahzab",
+        "recent_form_score": 0.92,
+        "career_rating": 0.8,
+        "fitness_score": 0.7,
+        "consistency_score": 0.75
+    },
+    {
+        "id": 4,
+        "name": "Ali Ahmed",
+        "recent_form_score": 0.75,
+        "career_rating": 0.85,
+        "fitness_score": 0.95,
+        "consistency_score": 0.8
+    },
+    {
+        "id": 5,
+        "name": "Umar Khan",
+        "recent_form_score": 0.85,
+        "career_rating": 0.9,
+        "fitness_score": 0.8,
+        "consistency_score": 0.88
+    },
+    {
+        "id": 6,
+        "name": "Ahmed Hassan",
+        "recent_form_score": 0.92,
+        "career_rating": 0.8,
+        "fitness_score": 0.7,
+        "consistency_score": 0.75
+    },
+    {
+        "id": 7,
+        "name": "Yousaf Malik",
+        "recent_form_score": 0.75,
+        "career_rating": 0.85,
+        "fitness_score": 0.95,
+        "consistency_score": 0.8
+    },
+    {
+        "id": 8,
+        "name": "Usman Khan",
+        "recent_form_score": 0.85,
+        "career_rating": 0.9,
+        "fitness_score": 0.8,
+        "consistency_score": 0.88
+    },
+    {
+        "id": 9,
+        "name": "Ali Rehan",
+        "recent_form_score": 0.92,
+        "career_rating": 0.8,
+        "fitness_score": 0.7,
+        "consistency_score": 0.75
+    },
+    {
+        "id": 10,
+        "name": "Bilal Ahmed",
+        "recent_form_score": 0.75,
+        "career_rating": 0.85,
+        "fitness_score": 0.95,
+        "consistency_score": 0.8
+    },
+    {
+        "id": 11,
+        "name": "Kamran Ali",
+        "recent_form_score": 0.85,
+        "career_rating": 0.9,
+        "fitness_score": 0.8,
+        "consistency_score": 0.88
+    },
+    {
+        "id": 12,
+        "name": "Talha Khan",
+        "recent_form_score": 0.92,
+        "career_rating": 0.8,
+        "fitness_score": 0.7,
+        "consistency_score": 0.75
+    },
+    {
+        "id": 13,
+        "name": "Safdar Ali",
+        "recent_form_score": 0.75,
+        "career_rating": 0.85,
+        "fitness_score": 0.95,
+        "consistency_score": 0.8
+    },
+    {
+        "id": 14,
+        "name": "Asad Ali",
+        "recent_form_score": 0.85,
+        "career_rating": 0.9,
+        "fitness_score": 0.8,
+        "consistency_score": 0.88
+    },
+    {
+        "id": 15,
+        "name": "Salman Ali",
+        "recent_form_score": 0.92,
+        "career_rating": 0.8,
+        "fitness_score": 0.7,
+        "consistency_score": 0.75
+    },
+    {
+        "id": 16,
+        "name": "Hameed Ali",
+        "recent_form_score": 0.85,
+        "career_rating": 0.9,
+        "fitness_score": 0.8,
+        "consistency_score": 0.88
+    },
+    {
+        "id": 17,
+        "name": "Huzaifa",
+        "recent_form_score": 0.92,
+        "career_rating": 0.8,
+        "fitness_score": 0.7,
+        "consistency_score": 0.75
+    },
+    {
+        "id": 7,
+        "name": "Usman Khan",
+        "recent_form_score": 0.13,
+        "career_rating": 0.15,
+        "fitness_score": 0.04,
+        "consistency_score": 0.12
+    },
+    {
+        "id": 5,
+        "name": "Ahmed Hassan",
+        "recent_form_score": 0.06,
+        "career_rating": 0.12,
+        "fitness_score": 0.08,
+        "consistency_score": 0.13
+    },
+    {
+        "id": 9,
+        "name": "Bilal Ahmed",
+        "recent_form_score": 0.13,
+        "career_rating": 0,
+        "fitness_score": 0.07,
+        "consistency_score": 0.13
+    },
+    {
+        "id": 1,
+        "name": "Muhammad Sohaib",
+        "recent_form_score": 0.04,
+        "career_rating": 0.06,
+        "fitness_score": 0.09,
+        "consistency_score": 0.15
+    },
+    {
+        "id": 2,
+        "name": "Shahzaib",
+        "recent_form_score": 0.14,
+        "career_rating": 0.15,
+        "fitness_score": 0.14,
+        "consistency_score": 0.1
+    },
+    {
+        "id": 6,
+        "name": "Yousaf Malik",
+        "recent_form_score": 0.15,
+        "career_rating": 0.13,
+        "fitness_score": 0.09,
+        "consistency_score": 0.19
+    },
+    {
+        "id": 8,
+        "name": "Ali Rehan",
+        "recent_form_score": 0.13,
+        "career_rating": 0.16,
+        "fitness_score": 0.11,
+        "consistency_score": 0.14
+    },
+    {
+        "id": 10,
+        "name": "Kamran Ali",
+        "recent_form_score": 0.16,
+        "career_rating": 0.14,
+        "fitness_score": 0.14,
+        "consistency_score": 0.13
+    },
+    {
+        "id": 7,
+        "name": "Usman Khan",
+        "recent_form_score": 0.13,
+        "career_rating": 0.15,
+        "fitness_score": 0.04,
+        "consistency_score": 0.12
+    },
+    {
+        "id": 5,
+        "name": "Ahmed Hassan",
+        "recent_form_score": 0.06,
+        "career_rating": 0.12,
+        "fitness_score": 0.08,
+        "consistency_score": 0.13
+    },
+    {
+        "id": 9,
+        "name": "Bilal Ahmed",
+        "recent_form_score": 0.13,
+        "career_rating": 0,
+        "fitness_score": 0.07,
+        "consistency_score": 0.13
+    },
+    {
+        "id": 1,
+        "name": "Muhammad Sohaib",
+        "recent_form_score": 0.04,
+        "career_rating": 0.06,
+        "fitness_score": 0.09,
+        "consistency_score": 0.15
+    },
+    {
+        "id": 2,
+        "name": "Shahzaib",
+        "recent_form_score": 0.14,
+        "career_rating": 0.15,
+        "fitness_score": 0.14,
+        "consistency_score": 0.1
+    },
+    {
+        "id": 6,
+        "name": "Yousaf Malik",
+        "recent_form_score": 0.15,
+        "career_rating": 0.13,
+        "fitness_score": 0.09,
+        "consistency_score": 0.19
+    },
+    {
+        "id": 8,
+        "name": "Ali Rehan",
+        "recent_form_score": 0.13,
+        "career_rating": 0.16,
+        "fitness_score": 0.11,
+        "consistency_score": 0.14
+    },
+    {
+        "id": 10,
+        "name": "Kamran Ali",
+        "recent_form_score": 0.16,
+        "career_rating": 0.14,
+        "fitness_score": 0.14,
+        "consistency_score": 0.13
+    },
+    {
+        "id": 7,
+        "name": "Usman Khan",
+        "recent_form_score": 0.1,
+        "career_rating": 1,
+        "fitness_score": 0.12,
+        "consistency_score": 0.1
+    },
+    {
+        "id": 5,
+        "name": "Ahmed Hassan",
+        "recent_form_score": 0.17,
+        "career_rating": 0.56,
+        "fitness_score": 0.41,
+        "consistency_score": 0.13
+    },
+    {
+        "id": 9,
+        "name": "Bilal Ahmed",
+        "recent_form_score": 0.19,
+        "career_rating": 0.64,
+        "fitness_score": 0.18,
+        "consistency_score": 0.13
+    },
+    {
+        "id": 1,
+        "name": "Muhammad Sohaib",
+        "recent_form_score": 0.37,
+        "career_rating": 0.43,
+        "fitness_score": 0.2,
+        "consistency_score": 0.19
+    },
+    {
+        "id": 2,
+        "name": "Shahzaib",
+        "recent_form_score": 0.17,
+        "career_rating": 0.1,
+        "fitness_score": 0.12,
+        "consistency_score": 0.12
+    },
+    {
+        "id": 6,
+        "name": "Yousaf Malik",
+        "recent_form_score": 0.15,
+        "career_rating": 0.52,
+        "fitness_score": 0.16,
+        "consistency_score": 0.16
+    },
+    {
+        "id": 8,
+        "name": "Ali Rehan",
+        "recent_form_score": 0.68,
+        "career_rating": 0.11,
+        "fitness_score": 0.15,
+        "consistency_score": 0.13
+    },
+    {
+        "id": 10,
+        "name": "Kamran Ali",
+        "recent_form_score": 0.4,
+        "career_rating": 0.47,
+        "fitness_score": 0.19,
+        "consistency_score": 0.18
+    },
+    {
+        "id": 7,
+        "name": "Usman Khan",
+        "recent_form_score": 0.1,
+        "career_rating": 1,
+        "fitness_score": 0.12,
+        "consistency_score": 0.1
+    },
+    {
+        "id": 5,
+        "name": "Ahmed Hassan",
+        "recent_form_score": 0.17,
+        "career_rating": 0.56,
+        "fitness_score": 0.41,
+        "consistency_score": 0.13
+    },
+    {
+        "id": 9,
+        "name": "Bilal Ahmed",
+        "recent_form_score": 0.19,
+        "career_rating": 0.64,
+        "fitness_score": 0.18,
+        "consistency_score": 0.13
+    },
+    {
+        "id": 1,
+        "name": "Muhammad Sohaib",
+        "recent_form_score": 0.37,
+        "career_rating": 0.43,
+        "fitness_score": 0.2,
+        "consistency_score": 0.19
+    },
+    {
+        "id": 2,
+        "name": "Shahzaib",
+        "recent_form_score": 0.17,
+        "career_rating": 0.1,
+        "fitness_score": 0.12,
+        "consistency_score": 0.12
+    },
+    {
+        "id": 6,
+        "name": "Yousaf Malik",
+        "recent_form_score": 0.15,
+        "career_rating": 0.52,
+        "fitness_score": 0.16,
+        "consistency_score": 0.16
+    },
+    {
+        "id": 8,
+        "name": "Ali Rehan",
+        "recent_form_score": 0.68,
+        "career_rating": 0.11,
+        "fitness_score": 0.15,
+        "consistency_score": 0.13
+    },
+    {
+        "id": 10,
+        "name": "Kamran Ali",
+        "recent_form_score": 0.4,
+        "career_rating": 0.47,
+        "fitness_score": 0.19,
+        "consistency_score": 0.18
+    },
+    {
+        "id": 7,
+        "name": "Usman Khan",
+        "recent_form_score": 0.1,
+        "career_rating": 1,
+        "fitness_score": 0.12,
+        "consistency_score": 0.1
+    },
+    {
+        "id": 5,
+        "name": "Ahmed Hassan",
+        "recent_form_score": 0.17,
+        "career_rating": 0.56,
+        "fitness_score": 0.41,
+        "consistency_score": 0.13
+    },
+    {
+        "id": 9,
+        "name": "Bilal Ahmed",
+        "recent_form_score": 0.19,
+        "career_rating": 0.64,
+        "fitness_score": 0.18,
+        "consistency_score": 0.13
+    },
+    {
+        "id": 1,
+        "name": "Muhammad Sohaib",
+        "recent_form_score": 0.37,
+        "career_rating": 0.43,
+        "fitness_score": 0.2,
+        "consistency_score": 0.19
+    },
+    {
+        "id": 2,
+        "name": "Shahzaib",
+        "recent_form_score": 0.17,
+        "career_rating": 0.1,
+        "fitness_score": 0.12,
+        "consistency_score": 0.12
+    },
+    {
+        "id": 6,
+        "name": "Yousaf Malik",
+        "recent_form_score": 0.15,
+        "career_rating": 0.52,
+        "fitness_score": 0.16,
+        "consistency_score": 0.16
+    },
+    {
+        "id": 8,
+        "name": "Ali Rehan",
+        "recent_form_score": 0.68,
+        "career_rating": 0.11,
+        "fitness_score": 0.15,
+        "consistency_score": 0.13
+    },
+    {
+        "id": 10,
+        "name": "Kamran Ali",
+        "recent_form_score": 0.4,
+        "career_rating": 0.47,
+        "fitness_score": 0.19,
+        "consistency_score": 0.18
+    },
+    {
+        "id": 7,
+        "name": "Usman Khan",
+        "recent_form_score": 0.1,
+        "career_rating": 1,
+        "fitness_score": 0.12,
+        "consistency_score": 0.1
+    },
+    {
+        "id": 5,
+        "name": "Ahmed Hassan",
+        "recent_form_score": 0.17,
+        "career_rating": 0.56,
+        "fitness_score": 0.41,
+        "consistency_score": 0.13
+    },
+    {
+        "id": 9,
+        "name": "Bilal Ahmed",
+        "recent_form_score": 0.19,
+        "career_rating": 0.64,
+        "fitness_score": 0.18,
+        "consistency_score": 0.13
+    },
+    {
+        "id": 1,
+        "name": "Muhammad Sohaib",
+        "recent_form_score": 0.37,
+        "career_rating": 0.43,
+        "fitness_score": 0.2,
+        "consistency_score": 0.19
+    },
+    {
+        "id": 2,
+        "name": "Shahzaib",
+        "recent_form_score": 0.17,
+        "career_rating": 0.1,
+        "fitness_score": 0.12,
+        "consistency_score": 0.12
+    },
+    {
+        "id": 6,
+        "name": "Yousaf Malik",
+        "recent_form_score": 0.15,
+        "career_rating": 0.52,
+        "fitness_score": 0.16,
+        "consistency_score": 0.16
+    },
+    {
+        "id": 8,
+        "name": "Ali Rehan",
+        "recent_form_score": 0.68,
+        "career_rating": 0.11,
+        "fitness_score": 0.15,
+        "consistency_score": 0.13
+    },
+    {
+        "id": 10,
+        "name": "Kamran Ali",
+        "recent_form_score": 0.4,
+        "career_rating": 0.47,
+        "fitness_score": 0.19,
+        "consistency_score": 0.18
+    },
+    {
+        "id": 7,
+        "name": "Usman Khan",
+        "recent_form_score": 0.1,
+        "career_rating": 1,
+        "fitness_score": 0.12,
+        "consistency_score": 0.1
+    },
+    {
+        "id": 5,
+        "name": "Ahmed Hassan",
+        "recent_form_score": 0.17,
+        "career_rating": 0.56,
+        "fitness_score": 0.41,
+        "consistency_score": 0.13
+    },
+    {
+        "id": 9,
+        "name": "Bilal Ahmed",
+        "recent_form_score": 0.19,
+        "career_rating": 0.64,
+        "fitness_score": 0.18,
+        "consistency_score": 0.13
+    },
+    {
+        "id": 1,
+        "name": "Muhammad Sohaib",
+        "recent_form_score": 0.37,
+        "career_rating": 0.43,
+        "fitness_score": 0.2,
+        "consistency_score": 0.19
+    },
+    {
+        "id": 2,
+        "name": "Shahzaib",
+        "recent_form_score": 0.17,
+        "career_rating": 0.1,
+        "fitness_score": 0.12,
+        "consistency_score": 0.12
+    },
+    {
+        "id": 6,
+        "name": "Yousaf Malik",
+        "recent_form_score": 0.15,
+        "career_rating": 0.52,
+        "fitness_score": 0.16,
+        "consistency_score": 0.16
+    },
+    {
+        "id": 8,
+        "name": "Ali Rehan",
+        "recent_form_score": 0.68,
+        "career_rating": 0.11,
+        "fitness_score": 0.15,
+        "consistency_score": 0.13
+    },
+    {
+        "id": 10,
+        "name": "Kamran Ali",
+        "recent_form_score": 0.4,
+        "career_rating": 0.47,
+        "fitness_score": 0.19,
+        "consistency_score": 0.18
+    },
+    {
+        "id": 7,
+        "name": "Usman Khan",
+        "recent_form_score": 0.1,
+        "career_rating": 1,
+        "fitness_score": 0.12,
+        "consistency_score": 0.1
+    },
+    {
+        "id": 5,
+        "name": "Ahmed Hassan",
+        "recent_form_score": 0.17,
+        "career_rating": 0.56,
+        "fitness_score": 0.41,
+        "consistency_score": 0.13
+    },
+    {
+        "id": 9,
+        "name": "Bilal Ahmed",
+        "recent_form_score": 0.19,
+        "career_rating": 0.64,
+        "fitness_score": 0.18,
+        "consistency_score": 0.13
+    },
+    {
+        "id": 1,
+        "name": "Muhammad Sohaib",
+        "recent_form_score": 0.37,
+        "career_rating": 0.43,
+        "fitness_score": 0.2,
+        "consistency_score": 0.19
+    },
+    {
+        "id": 2,
+        "name": "Shahzaib",
+        "recent_form_score": 0.17,
+        "career_rating": 0.1,
+        "fitness_score": 0.12,
+        "consistency_score": 0.12
+    },
+    {
+        "id": 6,
+        "name": "Yousaf Malik",
+        "recent_form_score": 0.15,
+        "career_rating": 0.52,
+        "fitness_score": 0.16,
+        "consistency_score": 0.16
+    },
+    {
+        "id": 8,
+        "name": "Ali Rehan",
+        "recent_form_score": 0.68,
+        "career_rating": 0.11,
+        "fitness_score": 0.15,
+        "consistency_score": 0.13
+    },
+    {
+        "id": 10,
+        "name": "Kamran Ali",
+        "recent_form_score": 0.4,
+        "career_rating": 0.47,
+        "fitness_score": 0.19,
+        "consistency_score": 0.18
+    },
+    {
+        "id": 7,
+        "name": "Usman Khan",
+        "recent_form_score": 0.15,
+        "career_rating": 0.16,
+        "fitness_score": 0.16,
+        "consistency_score": 0.2
+    },
+    {
+        "id": 5,
+        "name": "Ahmed Hassan",
+        "recent_form_score": 0.14,
+        "career_rating": 0.19,
+        "fitness_score": 0.49,
+        "consistency_score": 0.16
+    },
+    {
+        "id": 9,
+        "name": "Bilal Ahmed",
+        "recent_form_score": 0.14,
+        "career_rating": 0.17,
+        "fitness_score": 0.18,
+        "consistency_score": 0.15
+    },
+    {
+        "id": 1,
+        "name": "Muhammad Sohaib",
+        "recent_form_score": 0.18,
+        "career_rating": 0.2,
+        "fitness_score": 0.15,
+        "consistency_score": 0.18
+    },
+    {
+        "id": 2,
+        "name": "Shahzaib",
+        "recent_form_score": 0.17,
+        "career_rating": 0.17,
+        "fitness_score": 0.19,
+        "consistency_score": 0.17
+    },
+    {
+        "id": 6,
+        "name": "Yousaf Malik",
+        "recent_form_score": 0.24,
+        "career_rating": 0.2,
+        "fitness_score": 0.2,
+        "consistency_score": 0.49
+    },
+    {
+        "id": 8,
+        "name": "Ali Rehan",
+        "recent_form_score": 0.2,
+        "career_rating": 0.14,
+        "fitness_score": 0.18,
+        "consistency_score": 0.17
+    },
+    {
+        "id": 10,
+        "name": "Kamran Ali",
+        "recent_form_score": 0.14,
+        "career_rating": 0.17,
+        "fitness_score": 0.16,
+        "consistency_score": 0.15
+    },
+    {
+        "id": 7,
+        "name": "Usman Khan",
+        "recent_form_score": 0.15,
+        "career_rating": 0.16,
+        "fitness_score": 0.16,
+        "consistency_score": 0.2
+    },
+    {
+        "id": 5,
+        "name": "Ahmed Hassan",
+        "recent_form_score": 0.14,
+        "career_rating": 0.19,
+        "fitness_score": 0.49,
+        "consistency_score": 0.16
+    },
+    {
+        "id": 9,
+        "name": "Bilal Ahmed",
+        "recent_form_score": 0.14,
+        "career_rating": 0.17,
+        "fitness_score": 0.18,
+        "consistency_score": 0.15
+    },
+    {
+        "id": 1,
+        "name": "Muhammad Sohaib",
+        "recent_form_score": 0.18,
+        "career_rating": 0.2,
+        "fitness_score": 0.15,
+        "consistency_score": 0.18
+    },
+    {
+        "id": 2,
+        "name": "Shahzaib",
+        "recent_form_score": 0.17,
+        "career_rating": 0.17,
+        "fitness_score": 0.19,
+        "consistency_score": 0.17
+    },
+    {
+        "id": 6,
+        "name": "Yousaf Malik",
+        "recent_form_score": 0.24,
+        "career_rating": 0.2,
+        "fitness_score": 0.2,
+        "consistency_score": 0.49
+    },
+    {
+        "id": 8,
+        "name": "Ali Rehan",
+        "recent_form_score": 0.2,
+        "career_rating": 0.14,
+        "fitness_score": 0.18,
+        "consistency_score": 0.17
+    },
+    {
+        "id": 10,
+        "name": "Kamran Ali",
+        "recent_form_score": 0.14,
+        "career_rating": 0.17,
+        "fitness_score": 0.16,
+        "consistency_score": 0.15
+    },
+    {
+        "id": 7,
+        "name": "Usman Khan",
+        "recent_form_score": 0.15,
+        "career_rating": 0.16,
+        "fitness_score": 0.16,
+        "consistency_score": 0.2
+    },
+    {
+        "id": 5,
+        "name": "Ahmed Hassan",
+        "recent_form_score": 0.14,
+        "career_rating": 0.19,
+        "fitness_score": 0.49,
+        "consistency_score": 0.16
+    },
+    {
+        "id": 9,
+        "name": "Bilal Ahmed",
+        "recent_form_score": 0.14,
+        "career_rating": 0.17,
+        "fitness_score": 0.18,
+        "consistency_score": 0.15
+    },
+    {
+        "id": 1,
+        "name": "Muhammad Sohaib",
+        "recent_form_score": 0.18,
+        "career_rating": 0.2,
+        "fitness_score": 0.15,
+        "consistency_score": 0.18
+    },
+    {
+        "id": 2,
+        "name": "Shahzaib",
+        "recent_form_score": 0.17,
+        "career_rating": 0.17,
+        "fitness_score": 0.19,
+        "consistency_score": 0.17
+    },
+    {
+        "id": 6,
+        "name": "Yousaf Malik",
+        "recent_form_score": 0.24,
+        "career_rating": 0.2,
+        "fitness_score": 0.2,
+        "consistency_score": 0.49
+    },
+    {
+        "id": 8,
+        "name": "Ali Rehan",
+        "recent_form_score": 0.2,
+        "career_rating": 0.14,
+        "fitness_score": 0.18,
+        "consistency_score": 0.17
+    },
+    {
+        "id": 10,
+        "name": "Kamran Ali",
+        "recent_form_score": 0.14,
+        "career_rating": 0.17,
+        "fitness_score": 0.16,
+        "consistency_score": 0.15
+    }
+]

@@ -1,0 +1,15 @@
+{
+  "dataset_path": "data/match_data.json",
+  "model_path": "models/win_predictor.pkl",
+  "players_data_path": "data/players_data.json",
+  "performance_model_path": "models/performance_gradient_boosting.pkl",
+  "model_version": "1.0",
+  "confidence_threshold": 0.6,
+  "auto_prediction": true,
+  "model_type": "RandomForest",
+  "api": {
+    "host": "0.0.0.0",
+    "port": 5001,
+    "log_level": "info"
+  }
+}
